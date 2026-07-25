@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: "Assets/Caba\xF1a/SampleScene.unity"
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Nuba/0_Configuracion_Proyecto/Scenes/INICIO.unity
+    guid: 3d40dec419f9430438f9d38ad1e98601
+  - enabled: 1
+    path: Assets/Nuba/0_Configuracion_Proyecto/Scenes/Menu.unity
+    guid: 20773d790e656774da0dda0fb5b2bb99
+  - enabled: 1
+    path: Assets/Nuba/0_Configuracion_Proyecto/Scenes/Unity_Videojuego_Nubba.unity
+    guid: a596a90595b0c4e4a9db2716b1f34397
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
